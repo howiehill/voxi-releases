@@ -21,3 +21,6 @@ You can change any of these keys under **Change key bindings…** in the menu ba
 
 ## Updates
 Voxi checks for updates on its own. When a new version is out you'll get a notification, and an **Update available — Install…** item appears in the menu bar menu. Click it, then **Install Update**. You can also choose **Check for Updates…** at any time.
+
+## What's new
+See the [changelog](CHANGELOG.md) for what changed in each version.
