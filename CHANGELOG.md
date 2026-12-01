@@ -2,6 +2,9 @@
 
 What's new in each version of Voxi. Voxi updates itself, or [download the latest version](https://github.com/howiehill/voxi-releases/releases/latest/download/Voxi.dmg).
 
+## 1.1.4 (1 December 2026)
+- **No more stuck repeating.** Long dictations could sometimes end in a loop like "the cost of the cost of the cost…". Voxi now stops the speech engine getting stuck, and cuts any repeat that slips through down to one.
+
 ## 1.1.3 (1 December 2026)
 - **Much smaller updates.** Voxi now keeps its speech engine in its own folder, so future updates are about 15 MB instead of 800 MB.
 
