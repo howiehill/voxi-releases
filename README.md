@@ -17,7 +17,9 @@ Requires a Mac with Apple silicon (M1 or later) on macOS 13 or newer.
 | Hold fn, tap **Space** | Hands-free. Press fn again to finish (orange dot) |
 | **Esc** | Cancels |
 
-You can change any of these keys under **Change key bindings…** in the menu bar.
+Say punctuation as you go: "comma", "full stop", "question mark", "new line", "new paragraph".
+
+You can change any of these keys, including shortcuts like ⌘\` for keyboards without a usable fn key, in **Voxi Settings → Shortcuts** from the menu bar.
 
 ## Updates
 Voxi checks for updates on its own. When a new version is out you'll get a notification, and an **Update available — Install…** item appears in the menu bar menu. Click it, then **Install Update**. You can also choose **Check for Updates…** at any time.
