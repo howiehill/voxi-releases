@@ -2,14 +2,14 @@
 
 What's new in each version of Voxi. Voxi updates itself, or [download the latest version](https://github.com/howiehill/voxi-releases/releases/latest/download/Voxi.dmg).
 
-## Unreleased (coming in the next version)
+## 1.1.2 (1 December 2026)
 - **Spoken punctuation.** Say "comma", "full stop", "question mark", "exclamation mark", "colon", "semicolon", "dot dot dot", "open/close bracket" or "open/close quote" to type the mark itself. "Period" works at the end of a sentence.
 - **Better at hearing punctuation words.** "Dear Sir comma" no longer comes out as "Dear Sir, come on".
 - **"New paragraph" works anywhere.** Saying it at the start or end of a dictation now leaves a blank line too, not just in the middle.
-- **History window.** *Show history* opens a list of past dictations, newest first, with search, a Copy button on each one, and *Clear history…*.
+- **History window.** *History…* in the menu (or Settings → Dictation) opens a list of past dictations, newest first, with search, a Copy button on each one, and *Clear history…*.
 - **Settings apply when you save.** Changes to the settings file apply as soon as you save it, so the *Reload settings* menu item is gone. A settings file with a mistake in it is no longer overwritten.
-- **Tidier menu.** *Voxi Settings* replaces *Change key bindings…*. The key-hint line and *Edit settings / vocabulary…* are gone; use the new *JSON Settings* button in Voxi Settings instead.
-- Settings window icons are no longer cut off.
+- **Redesigned Voxi Settings.** A proper Mac settings window with General, Shortcuts, Dictation and About tabs. Open at login, history, updates and the version number now live there.
+- **Shorter menu bar menu:** quick toggles, *Voxi Settings…* (⌘,), *History…* and *Quit*. The *Press Enter after dictation* switch is gone: the send shortcut always presses Enter and the no-send shortcut never does.
 
 ## 1.1.1 (30 November 2026)
 - **Record your own key bindings**, including shortcuts like ⌘\` and ⌘1, for keyboards whose fn key the Mac can't see (e.g. Logitech).
