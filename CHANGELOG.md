@@ -2,6 +2,9 @@
 
 What's new in each version of Voxi. Voxi updates itself, or [download the latest version](https://github.com/howiehill/voxi-releases/releases/latest/download/Voxi.dmg).
 
+## 1.1.5 (1 December 2026)
+- **Long dictations come out whole.** Anything over 30 seconds could lose a few words and its punctuation partway through. Now the whole dictation is written out properly, however long it is.
+
 ## 1.1.4 (1 December 2026)
 - **No more stuck repeating.** Long dictations could sometimes end in a loop like "the cost of the cost of the cost…". Voxi now stops the speech engine getting stuck, and cuts any repeat that slips through down to one.
 
