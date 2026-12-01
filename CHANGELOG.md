@@ -2,6 +2,9 @@
 
 What's new in each version of Voxi. Voxi updates itself, or [download the latest version](https://github.com/howiehill/voxi-releases/releases/latest/download/Voxi.dmg).
 
+## 1.1.3 (1 December 2026)
+- **Much smaller updates.** Voxi now keeps its speech engine in its own folder, so future updates are about 15 MB instead of 800 MB.
+
 ## 1.1.2 (1 December 2026)
 - **Spoken punctuation.** Say "comma", "full stop", "question mark", "exclamation mark", "colon", "semicolon", "dot dot dot", "open/close bracket" or "open/close quote" to type the mark itself. "Period" works at the end of a sentence.
 - **Better at hearing punctuation words.** "Dear Sir comma" no longer comes out as "Dear Sir, come on".
