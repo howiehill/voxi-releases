@@ -3,6 +3,21 @@
     <channel>
         <title>Voxi</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Tue, 01 Dec 2026 10:36:27 +1000</pubDate>
+            <sparkle:version>10102</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>What's new in Voxi 1.1.2</h3><p>Spoken punctuation (say comma, full stop, question mark…), new paragraph works anywhere, a History window with search and copy, settings that apply as soon as you save, and a redesigned Voxi Settings window.</p>
+]]></description>
+            <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi-1.1.2.zip" length="815568784" type="application/octet-stream" sparkle:edSignature="lIYGdntJZj+pA3HbbDsIpNI8m/J8TkRNKhC/CvmzHo0xiohyVGewxyjodY5FWkvP6rVRa4cwDzrCECmHrkOUBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10102-10101.delta" sparkle:deltaFrom="10101" length="164650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+XksRx15nU7Q5dncMNb5LMx64P4+64L/PvhaB9yCd2aXcr7KYmKOxU7SYbg7a2OBfDfquxw4v+geH8VDzEtAAQ=="/>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10102-10100.delta" sparkle:deltaFrom="10100" length="172922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wTQ7cToCdMsuoBSAwjzTlq4FTZklcUk4fZCNx57KBeNDAZYjrt2+4kkn+xOESe/GmojKN4uuUHRg/eB0C8YlBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Mon, 30 Nov 2026 15:33:01 +1000</pubDate>
             <sparkle:version>10101</sparkle:version>
