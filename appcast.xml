@@ -3,6 +3,24 @@
     <channel>
         <title>Voxi</title>
         <item>
+            <title>1.1.6</title>
+            <pubDate>Thu, 03 Dec 2026 12:52:59 +1000</pubDate>
+            <sparkle:version>10106</sparkle:version>
+            <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>What's new in Voxi 1.1.6</h3><p>Live captions above the waveform (turn on in Settings or the menu bar). Edit mode: say "edit mode" to change what you've dictated by voice. Dictation accuracy restored. Spoken symbols (at sign, equals sign, hashtag…) and sums (12 divided by 4 → 12 ÷ 4). No more made-up text when holding the key in silence. No stray space at the start of a paste.</p>
+]]></description>
+            <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi-1.1.6.zip" length="5091942" type="application/octet-stream" sparkle:edSignature="bvG+cFGDvhfu8JaBVXFUtHYxRYB++zlo4VaP71RAMiGPo3iV/iOkWufCftyITTn+c9lUa+j3CyzEAZnKZDnuAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10106-10105.delta" sparkle:deltaFrom="10105" length="185286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IYpZAbJsQiEAOG8zqdQhEr6lNPyEPWhRIP9w8fCfh90EcRD0yWudkMuCPmR2fO1HPzFTvn0VxM1gSsP/ki0uAA=="/>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10106-10104.delta" sparkle:deltaFrom="10104" length="184922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6ULl2H+WQ+gf/7xh8X+Yjd1Opi8P/Mh8MVJejbn4szYyKhlTSUkZGooR0Kk3LnxjiZSbz1NSXOHLoCu1fwo7AQ=="/>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10106-10103.delta" sparkle:deltaFrom="10103" length="186178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WXf24mv47z1+R/Kl3LhCOG7akUoHW6g1TxEWRc1zOkA0hLYaBvY7YANFBwRNxp1EAt9niYce9tI10gPE+N22DQ=="/>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10106-10102.delta" sparkle:deltaFrom="10102" length="207662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WyEIq4h4SKOJgrcTOFNbPSJAIJm+s86fv4TWfXJITKD2gFKVg3sKstwHg2vWdVOQNIeWGRkuFQZKRmQEWpusAw=="/>
+                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10106-10101.delta" sparkle:deltaFrom="10101" length="281738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v2qoC3jcdJTc+80akvPXLrcQvbw8mRPS3kuc9LgVx6vuSQQ20M9l3zC241590/l+1/sJcIDRRKBvzbBYNQcGBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.5</title>
             <pubDate>Tue, 01 Dec 2026 15:45:35 +1000</pubDate>
             <sparkle:version>10105</sparkle:version>
@@ -35,22 +53,6 @@
                 <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10104-10102.delta" sparkle:deltaFrom="10102" length="97750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2BgUwTls3KuUDAciAHFSUpJMgcBJvywqKjO0+StqrUBAhC8C+249E+AsWKPKqFXuVVaX+btCYCylv8gI3A5VBg=="/>
                 <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10104-10101.delta" sparkle:deltaFrom="10101" length="187026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mQuJ6ejy1adcVsCUnFM3WHxTk6N6XusMONIuA2NkXmT1ks/hLLREgbcshc4t6Fv6TUC5FaEe+6PSp6/GnSAEBw=="/>
                 <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10104-10100.delta" sparkle:deltaFrom="10100" length="196298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Mgx9WEykQNnvR3DAdsg2K1hxnaT71pZ/KY1Zlny/6KdFAz8NsIdMUJYjSvJR+wXacW8g3vZTso3ixNd2kK/eDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.3</title>
-            <pubDate>Tue, 01 Dec 2026 10:58:28 +1000</pubDate>
-            <sparkle:version>10103</sparkle:version>
-            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>What's new in Voxi 1.1.3</h3><p>Much smaller updates from now on: Voxi keeps its speech engine in its own folder, so future updates are about 15 MB instead of 800 MB.</p>
-]]></description>
-            <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi-1.1.3.zip" length="815589946" type="application/octet-stream" sparkle:edSignature="YvuiDhJVYVMu6fBsWB3dYirwvOjN3dwVwlKBzPKS33OysvGW8NLh1yCF/D6yziYMfJrI5fR4VeiApJsdvyIZDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10103-10102.delta" sparkle:deltaFrom="10102" length="96290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eYZWQ4prLbXTqxK7TajzV7P6Svmhwi5OqGAiq6nGrd8/XNin3q6yB6dthMTHNBs8HUUQIU2c8InVVWfy55agBw=="/>
-                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10103-10101.delta" sparkle:deltaFrom="10101" length="185470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PRgwK0bv1evJhoRsbg1wsD2OJjySzentUkKRfACblRy3FCKji7NDFCgoaqb4R4a3uyFyvvwbOgJvP0z7ftCTBA=="/>
-                <enclosure url="https://github.com/howiehill/voxi-releases/releases/download/updates/Voxi10103-10100.delta" sparkle:deltaFrom="10100" length="192794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wgnre1SHWBpnJi27LVHqQ1l1NG2uZ6PwyzuBCVM9ncU2Zp/LszxzWXBb5USASItM4LLdAZ7yMv5ejIzgvtX8Dw=="/>
             </sparkle:deltas>
         </item>
     </channel>
